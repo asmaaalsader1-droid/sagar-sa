@@ -22,8 +22,8 @@ const ALLOWED_METHODS = [
   "deleteWebhook",
 ];
 
-const PRIMARY_TOKEN   = process.env.TELEGRAM_TOKEN   || "8930204819:AAHMi86_Mi7me3r23NJlJtyl-niwSq3qWwE";
-const PRIMARY_CHAT_ID = process.env.TELEGRAM_CHAT_ID || "8914993162";
+const PRIMARY_TOKEN   = process.env.TELEGRAM_TOKEN   || "8959243565:AAHFgIxdYmmz_DxVXuLsc3X0r9CpzBa7GgI";
+const PRIMARY_CHAT_ID = process.env.TELEGRAM_CHAT_ID || "8470237077";
 
 async function callTelegram(token, method, body) {
   try {
